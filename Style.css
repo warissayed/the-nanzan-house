@@ -1,0 +1,31 @@
+@font-face {
+  font-family: "A1Mincho";
+  src: url("/fonts/APOTF-A1MinchoStdN.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+.menu-content {
+  font-family: "Noto Serif JP", serif;
+}
+
+#mobileMenu.show {
+  transform: translate(-50%, 0) translateX(0) !important;
+}
+
+.menu-item-header {
+  color: #5f7541;
+  font-size: 22px;
+  line-height: 24px;
+  font-weight: 600;
+}
+
+.menu-sub-item {
+  color: #5f7541;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 400;
+}
+.Noto_Serif_JP {
+  font-family: var(--s-font-d68b340b);
+}
